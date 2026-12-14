@@ -3,7 +3,7 @@
 
 class Wogapi {
     config = {
-        version: "9.4.0r84892",
+        version: "9.5.0r86128",
     }
 
     player = {
